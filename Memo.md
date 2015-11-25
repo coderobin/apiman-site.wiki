@@ -6,7 +6,7 @@
 
 ## Notes:
 
-`
+```
 diff standalone-apiman.xml standalone-apiman.xml.orig 
 34,36c34,35
 <             <!--keystore path="apiman.jks" relative-to="jboss.server.config.dir" keystore-password="secret"
@@ -23,4 +23,4 @@ diff standalone-apiman.xml standalone-apiman.xml.orig
 <         <kc:auth-server-url>https://192.168.59.103:8443/auth</kc:auth-server-url>
 ---
 >         <kc:auth-server-url>/auth</kc:auth-server-url>
-`
+```
