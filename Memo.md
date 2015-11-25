@@ -46,3 +46,9 @@ diff apiman.properties apiman.properties.orig
 < 
 
 ```
+
+## Infra
+
+1. Docker Swarm
+2. K8
+3. Nomad
